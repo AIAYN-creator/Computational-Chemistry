@@ -87,7 +87,7 @@ done
 
 With this check, the script can be launched again after any interruption and it picks up where it stopped.
 
-**In the code:** [`run.sh` L10–L28](../sessions/02-hartree-fock/run.sh#L10-L28), called by [`ex2/generate.sh` L28](../sessions/02-hartree-fock/ex2-basis-sets/generate.sh#L28) and [`ex3/generate.sh` L18](../sessions/02-hartree-fock/ex3-bond-scans/generate.sh#L18), and directly as `../run.sh` in Ex. 4–6. Session 03 has an identical copy, called from [`S03 ex1/generate.sh` L30](../sessions/03-geometries-and-conformers/ex1-optimized-geometries/generate.sh#L30). The same idea, applied to results instead of jobs, appears in [`S03 ex1/extract.sh` L29–L32](../sessions/03-geometries-and-conformers/ex1-optimized-geometries/extract.sh#L29-L32): an optimisation that never printed `Stationary point found` is reported as `NOT-CONVERGED` instead of being read as if it had finished.
+**In the code:** [`run.sh` L13–L31](../sessions/02-hartree-fock/run.sh#L13-L31), called by [`ex2/generate.sh` L28](../sessions/02-hartree-fock/ex2-basis-sets/generate.sh#L28) and [`ex3/generate.sh` L18](../sessions/02-hartree-fock/ex3-bond-scans/generate.sh#L18), and directly as `../run.sh` in Ex. 4–6. Session 03 has an identical copy, called from [`S03 ex1/generate.sh` L30](../sessions/03-geometries-and-conformers/ex1-optimized-geometries/generate.sh#L30). The same idea, applied to results instead of jobs, appears in [`S03 ex1/extract.sh` L29–L32](../sessions/03-geometries-and-conformers/ex1-optimized-geometries/extract.sh#L29-L32): an optimisation that never printed `Stationary point found` is reported as `NOT-CONVERGED` instead of being read as if it had finished.
 
 ---
 

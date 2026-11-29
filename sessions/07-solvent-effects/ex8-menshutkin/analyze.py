@@ -107,9 +107,10 @@ def main():
     for name, krel in exp:
         print(f"  exp, hexane to {name:13s} k_rel = {krel:6d}  ->  ddG = {RT*np.log(krel):.2f} kcal/mol")
 
-    np.savetxt('results.dat',
-               np.column_stack([e, fe, rnc, rccl, q, mu, dG2, dGr]),
-               header='eps f(eps) d_NC d_CCl q_Cl mu dG2 dG_r', fmt='%10.4f')
+    with open('results.dat', 'w', newline='\n') as fh:
+        np.savetxt(fh,
+                   np.column_stack([e, fe, rnc, rccl, q, mu, dG2, dGr]),
+                   header='eps f(eps) d_NC d_CCl q_Cl mu dG2 dG_r', fmt='%10.4f')
     print('\nWritten results.dat')
 
 if __name__ == '__main__':

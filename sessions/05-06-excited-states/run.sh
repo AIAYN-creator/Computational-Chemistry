@@ -6,6 +6,9 @@
 # Safe to re-run after an interruption: finished jobs are skipped and
 # crashed or half-written ones are launched again.
 
+set -euo pipefail
+shopt -s nullglob  # do nothing if there are no .com files in the folder
+
 # The shell expands *.com into the list of every input in the folder.
 for f in *.com; do
 	# ${f%.com} strips ".com" from the end of the name:

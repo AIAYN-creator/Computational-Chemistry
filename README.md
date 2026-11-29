@@ -121,14 +121,14 @@ Every session follows the same layout. A `report/` folder appears only when the 
 
 **Where to start:** a session README ([02](sessions/02-hartree-fock/), [03](sessions/03-geometries-and-conformers/)) for the results, an exercise README for the reasoning behind each step, and the [Bash guide](docs/bash-for-gaussian.md) for how the scripts work.
 
-**What is tracked:** inputs, scripts, extracted data, figures, reports and their READMEs. Raw Gaussian outputs (`.log`, `.chk`) are left out, since everything the analysis needs is in the extracted data, and every figure can be rebuilt from the repository alone. The molecular dynamics trajectories and logs of Session 08 are left out for the same reason, and for their size. [`.gitattributes`](.gitattributes) keeps Unix line endings on scripts and inputs, so they run on Linux even after passing through Windows.
+**What is tracked:** inputs, scripts, extracted data, figures, reports and their READMEs. Raw Gaussian outputs (`.log`, `.chk`) are left out — with the sole exception of the four `.log` files in [`sessions/07-solvent-effects/ex8-menshutkin/logs/`](sessions/07-solvent-effects/ex8-menshutkin/logs/), kept to audit the report numbers directly — since everything else the analysis needs is in the extracted data, and every figure can be rebuilt from the repository alone. The molecular dynamics trajectories and logs of Session 08 are left out for the same reason, and for their size. [`.gitattributes`](.gitattributes) keeps Unix line endings on scripts and inputs, so they run on Linux even after passing through Windows.
 
 ## Tools
 
 - **Electronic structure:** Gaussian 09
 - **Molecular dynamics:** NAMD (simulation), VMD (visualisation and analysis)
 - **Automation:** Bash on Linux: job launching, input generation with `sed`, output parsing with `grep`/`awk`. See the **[Bash for Gaussian guide](docs/bash-for-gaussian.md)**
-- **Figures:** Python (NumPy, Matplotlib); PGFPlots/TikZ in the reports
+- **Analysis and figures:** Python 3 (`pip install -r requirements.txt` — NumPy, Matplotlib, SciPy); PGFPlots/TikZ in the reports
 - **Reports:** LaTeX
 
 ## Author

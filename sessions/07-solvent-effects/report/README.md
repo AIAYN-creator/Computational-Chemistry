@@ -4,7 +4,7 @@
 
 <table>
 <tr>
-<td width="190"><a href="extended/informe_extendido.pdf"><img src="extended/preview.png" width="170" alt="First page of the extended version"></a></td>
+<td width="190"><a href="extended/extended_report.pdf"><img src="extended/preview.png" width="170" alt="First page of the extended version"></a></td>
 <td>
 
 ### *The reaction field, not the dielectric constant*
@@ -12,7 +12,7 @@
 
 The exercise asks for correlations with the dielectric constant. None appears. Against the Onsager function f(ε), which is where ε actually enters the theory of the method, every quantity becomes a straight line, and the line predicts new solvents.
 
-**[Extended version (PDF, 9 pages)](extended/informe_extendido.pdf)**: the full argument, with the derivations, the cross-validation, the charges and dipoles, Hammond and Leffler, the comparison with experiment, the limits of the analysis and the failed calculations.
+**[Extended version (PDF, 9 pages)](extended/extended_report.pdf)**: the full argument, with the derivations, the cross-validation, the charges and dipoles, Hammond and Leffler, the comparison with experiment, the limits of the analysis and the failed calculations.
 
 **[Submitted report (PDF, 2 pages)](report.pdf)**: the same argument within the two-page limit of the course.
 
@@ -100,7 +100,7 @@ What was never cut: the case for PCM over SMD, the argument for ChelpG charges, 
 ## Inside the source
 
 - [`source/`](source/) holds the submitted report: [`report.tex`](source/report.tex), the bibliography, and Figure 1 ([`figura_s7.tex`](source/figura_s7.tex), four `pgfplots` panels in one row). The two-page tricks are visible in it: the table with `\setlength{\tabcolsep}{4pt}` and `siunitx` columns, and the bibliography inside a `multicols` environment at `\footnotesize`.
-- [`extended/`](extended/) holds the extended version and its sources: [`informe_extendido.tex`](extended/informe_extendido.tex), self-contained with its own preamble, its bibliography, and the four figures with their `pgfplots` sources. It adds the derivations, the leave-one-out table, the charge and dipole panels, the Hammond and Leffler plots, the failed calculations and the extraction script.
+- [`extended/`](extended/) holds the extended version and its sources: [`extended_report.tex`](extended/extended_report.tex), self-contained with its own preamble, its bibliography, and the four figures with their `pgfplots` sources. It adds the derivations, the leave-one-out table, the charge and dipole panels, the Hammond and Leffler plots, the failed calculations and the extraction script.
 
 ```bash
 cd source
@@ -108,7 +108,7 @@ pdflatex figura_s7.tex
 pdflatex report && bibtex report && pdflatex report && pdflatex report
 cd ../extended
 for f in fig*.tex; do pdflatex "$f"; done
-pdflatex informe_extendido && bibtex informe_extendido && pdflatex informe_extendido && pdflatex informe_extendido
+pdflatex extended_report && bibtex extended_report && pdflatex extended_report && pdflatex extended_report
 ```
 
 ## Files

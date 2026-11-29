@@ -13,7 +13,7 @@ Until now every calculation described an isolated molecule, in the gas phase. Re
 
 The Menshutkin reaction H₃N + CH₃Cl in six media. Correlated with ε, as the exercise asks, nothing is linear; against the Onsager function f(ε) = (ε − 1)/(2ε + 1), where ε actually enters the theory, every quantity is a straight line, and the line predicts new solvents within 1.5 kcal/mol.
 
-**[Case study: how the work was done](report/)** · **[Report (PDF, 2 pages)](report/report.pdf)** · **[Extended version (PDF, 9 pages)](report/extended/informe_extendido.pdf)**
+**[Case study: how the work was done](report/)** · **[Report (PDF, 2 pages)](report/report.pdf)** · **[Extended version (PDF, 9 pages)](report/extended/extended_report.pdf)**
 
 </td>
 </tr>

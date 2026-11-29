@@ -1,4 +1,6 @@
-# Gaussian binary / large files
+# Gaussian binary / large files and raw logs
+# (4 logs in sessions/07-solvent-effects/ex8-menshutkin/logs/ are force-tracked for auditability)
+*.log
 *.chk
 *.fchk
 *.rwf
