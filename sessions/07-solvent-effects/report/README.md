@@ -121,3 +121,4 @@ pdflatex extended_report && bibtex extended_report && pdflatex extended_report &
 | [`source/figura_s7.tex`](source/figura_s7.tex), [`source/figura_s7.pdf`](source/figura_s7.pdf) | Figure 1 of the report |
 | [`source/bibliografia.bib`](source/bibliografia.bib) | Bibliography of the submitted report |
 | [`extended/`](extended/) | The extended version: PDF, first-page preview, LaTeX source, bibliography and four figures |
+| [`extended/informe_extendido.pdf`](extended/informe_extendido.pdf) | A one-page pointer to `extended_report.pdf`, its earlier name, so that links shared before the rename still work |
