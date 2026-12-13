@@ -1,0 +1,16 @@
+beyond/iso-cis_d3.log -195.331212818
+beyond/iso-cis_wb97xd.log -195.241959247
+beyond/iso-trans_d3.log -195.336369231
+beyond/iso-trans_wb97xd.log -195.246115813
+beyond/nf_d3.log -434.552064895
+beyond/nf_wb97xd.log -434.388112796
+beyond/prod_d3.log -629.936085951
+beyond/prod-II_d3.log -629.936592965
+beyond/prod-II_wb97xd.log -629.694553522
+beyond/prod_wb97xd.log -629.693930202
+beyond/sep_gas.log -629.839601198
+beyond/ts1_d3.log -629.857766954
+beyond/ts1_wb97xd.log -629.597498868
+beyond/ts2_d3.log -629.857392102
+beyond/ts2_wb97xd_fallo1.log
+beyond/ts2_wb97xd.log -629.597304841

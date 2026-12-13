@@ -1,0 +1,353 @@
+ethanol/nf_ethanol.log: Sum of electronic and thermal Free Energies=         -434.504646
+gas/nf_gas.log: Sum of electronic and thermal Free Energies=         -434.493953
+methanol/nf_methanol.log: Sum of electronic and thermal Free Energies=         -434.503709
+ethanol/iso-trans_ethanol.log: Sum of electronic and thermal Free Energies=         -195.238982
+gas/iso-trans_gas.log: Sum of electronic and thermal Free Energies=         -195.234512
+methanol/iso-trans_methanol.log: Sum of electronic and thermal Free Energies=         -195.238729
+ethanol/prod_ethanol.log: Sum of electronic and thermal Free Energies=         -629.750134
+gas/prod_gas.log: Sum of electronic and thermal Free Energies=         -629.734680
+methanol/prod_methanol.log: Sum of electronic and thermal Free Energies=         -629.749365
+ethanol/ts1_ethanol.log: Sum of electronic and thermal Free Energies=         -629.684397
+gas/ts1_gas.log: Sum of electronic and thermal Free Energies=         -629.659534
+methanol/ts1_methanol.log: Sum of electronic and thermal Free Energies=         -629.684610
+ethanol/ts2_ethanol.log: Sum of electronic and thermal Free Energies=         -629.683060
+gas/ts2_gas.log: Sum of electronic and thermal Free Energies=         -629.659407
+methanol/ts2_methanol.log: Sum of electronic and thermal Free Energies=         -629.682667
+ethanol/nf_ethanol.log: Sum of electronic and thermal Enthalpies=            -434.467047
+gas/nf_gas.log: Sum of electronic and thermal Enthalpies=            -434.456264
+methanol/nf_methanol.log: Sum of electronic and thermal Enthalpies=            -434.466131
+ethanol/iso-trans_ethanol.log: Sum of electronic and thermal Enthalpies=            -195.203708
+gas/iso-trans_gas.log: Sum of electronic and thermal Enthalpies=            -195.199237
+methanol/iso-trans_methanol.log: Sum of electronic and thermal Enthalpies=            -195.203451
+ethanol/prod_ethanol.log: Sum of electronic and thermal Enthalpies=            -629.700276
+gas/prod_gas.log: Sum of electronic and thermal Enthalpies=            -629.684252
+methanol/prod_methanol.log: Sum of electronic and thermal Enthalpies=            -629.699430
+ethanol/ts1_ethanol.log: Sum of electronic and thermal Enthalpies=            -629.632207
+gas/ts1_gas.log: Sum of electronic and thermal Enthalpies=            -629.607685
+methanol/ts1_methanol.log: Sum of electronic and thermal Enthalpies=            -629.632552
+ethanol/ts2_ethanol.log: Sum of electronic and thermal Enthalpies=            -629.630576
+gas/ts2_gas.log: Sum of electronic and thermal Enthalpies=            -629.607216
+methanol/ts2_methanol.log: Sum of electronic and thermal Enthalpies=            -629.630810
+nf
+ Alpha  occ. eigenvalues --   -0.32914  -0.32344  -0.31086  -0.28240
+ Alpha virt. eigenvalues --   -0.11133  -0.01776  -0.00477   0.01287   0.01889
+iso-trans
+ Alpha  occ. eigenvalues --   -0.37547  -0.34501  -0.31145  -0.23630
+ Alpha virt. eigenvalues --   -0.03804   0.01031   0.02388   0.02679   0.03970
+iso-cis
+ Alpha  occ. eigenvalues --   -0.36686  -0.34640  -0.29970  -0.23778
+ Alpha virt. eigenvalues --   -0.03456   0.01113   0.02399   0.02650   0.03384
+gas/nf_gas.log
+ Frequencies --     87.0395               196.2350               232.6051
+ IR Inten    --      0.2356                 0.0586                 0.1714
+ Frequencies --    442.3130               534.7060               594.2494
+ IR Inten    --      0.5519                 0.2025                 1.0373
+ Frequencies --    613.5980               745.9859               771.8655
+ IR Inten    --     13.2415                 1.5420                77.3041
+ Frequencies --    816.9890               854.6656               896.0977
+ IR Inten    --     34.4972                 5.1320                13.9923
+ Frequencies --    909.5517               961.7370              1042.5570
+ IR Inten    --      1.5963                10.5000                43.7083
+ Frequencies --   1107.1361              1181.2512              1244.3495
+ IR Inten    --     12.6964                 9.8314                 5.2565
+ Frequencies --   1279.9603              1390.1388              1430.9282
+ IR Inten    --      8.9917               417.3282                36.2884
+ Frequencies --   1503.2336              1589.0518              1617.3044
+ IR Inten    --     73.5199               192.4631               106.4520
+ Frequencies --   3275.4069              3301.1928              3307.8952
+ IR Inten    --      0.5605                 4.2496                 0.1655
+gas/ts1_gas.log
+ Frequencies --   -521.7995                55.1044                67.1445
+ IR Inten    --     20.7554                 1.6533                 1.6963
+ Frequencies --     83.4980                96.6322               143.2244
+ IR Inten    --      4.7645                 0.1799                 9.8280
+ Frequencies --    166.5506               187.2916               217.6741
+ IR Inten    --      1.3471                 1.3248                 1.1951
+ Frequencies --    271.9381               336.0918               374.9785
+ IR Inten    --      0.4865                 1.5142                 3.9892
+ Frequencies --    423.3273               446.7482               519.4033
+ IR Inten    --      0.4490                 1.5244                 1.1644
+ Frequencies --    526.0666               567.7330               580.5006
+ IR Inten    --      2.8968                 4.9686                17.3024
+ Frequencies --    599.7240               733.8077               764.3591
+ IR Inten    --      7.0294                 2.2868                64.2608
+ Frequencies --    781.4820               799.6966               822.9997
+ IR Inten    --      5.6214                22.7837                13.2960
+ Frequencies --    840.5954               868.0702               876.0557
+ IR Inten    --      6.2772                10.3083                 2.9531
+ Frequencies --    884.1363               934.5380               986.8803
+ IR Inten    --     10.1847                 7.3294                10.7350
+ Frequencies --   1001.1294              1018.6028              1027.9215
+ IR Inten    --      0.9860                13.1787                 1.8789
+ Frequencies --   1035.1364              1047.8285              1064.1891
+ IR Inten    --      0.8746                 7.2278                 4.5196
+ Frequencies --   1098.0301              1109.5072              1160.0851
+ IR Inten    --     12.0930                 0.5435                32.1253
+ Frequencies --   1186.9717              1235.9772              1288.0410
+ IR Inten    --     23.9801                29.1833                 8.7108
+ Frequencies --   1295.5443              1365.3258              1382.1398
+ IR Inten    --      4.4902               372.8049                20.0345
+ Frequencies --   1401.1634              1427.2916              1434.1229
+ IR Inten    --     23.9726                 2.1666                10.8571
+ Frequencies --   1491.8958              1511.4667              1519.7916
+ IR Inten    --      7.3865                 6.1252                12.4737
+ Frequencies --   1567.4576              1584.5172              1599.0966
+ IR Inten    --     35.5324               231.7922                 2.4515
+ Frequencies --   1602.9315              3035.7075              3096.4602
+ IR Inten    --     48.1828                20.3111                17.9400
+ Frequencies --   3124.6186              3158.5227              3160.0901
+ IR Inten    --     14.3451                 8.2457                10.4644
+ Frequencies --   3177.4753              3237.7003              3246.4553
+ IR Inten    --      5.9131                 3.9147                 6.7949
+ Frequencies --   3259.3028              3266.9977              3293.3323
+ IR Inten    --      0.9113                 0.9156                 0.6597
+gas/ts2_gas.log
+ Frequencies --   -521.2013                57.1252                69.0425
+ IR Inten    --     23.4285                 5.7438                 1.0475
+ Frequencies --     71.8896                85.0250               109.6539
+ IR Inten    --      3.3702                 0.9646                 0.2448
+ Frequencies --    171.7405               197.6418               229.1689
+ IR Inten    --      3.6134                 9.4346                 0.6585
+ Frequencies --    262.4991               336.9966               370.8540
+ IR Inten    --      0.3856                 1.4481                 4.8973
+ Frequencies --    432.5162               439.4689               517.7479
+ IR Inten    --      0.8180                 1.3413                 3.1688
+ Frequencies --    534.5822               572.4338               579.7106
+ IR Inten    --      0.8606                 1.2464                18.0235
+ Frequencies --    614.1336               747.6015               768.2569
+ IR Inten    --     11.7467                 5.0088                55.3204
+ Frequencies --    782.8189               792.6323               805.0363
+ IR Inten    --     17.5452                 2.1917                22.0913
+ Frequencies --    828.2033               850.1276               875.5854
+ IR Inten    --     21.0687                10.4701                 6.1263
+ Frequencies --    883.4577               925.1846               974.4839
+ IR Inten    --      6.0592                 9.4172                 9.9312
+ Frequencies --    995.7766              1004.4300              1031.0404
+ IR Inten    --      5.6459                 0.4221                 5.5709
+ Frequencies --   1040.3591              1051.2015              1063.4527
+ IR Inten    --      8.4891                14.2581                11.0307
+ Frequencies --   1102.0919              1116.9205              1165.6377
+ IR Inten    --      6.8953                 1.3092                34.6317
+ Frequencies --   1190.4297              1225.1718              1282.1805
+ IR Inten    --     15.4271                22.9866                 4.1602
+ Frequencies --   1295.9236              1368.5501              1379.4115
+ IR Inten    --      4.5063               484.1139                14.5980
+ Frequencies --   1407.4680              1425.5190              1435.4262
+ IR Inten    --     17.5536                 5.9011                 6.0994
+ Frequencies --   1492.3663              1513.0101              1519.2853
+ IR Inten    --      8.1270                 8.7147                14.9721
+ Frequencies --   1568.0935              1592.0844              1596.4749
+ IR Inten    --      5.1847               259.4236                 5.7202
+ Frequencies --   1597.3052              3026.8959              3093.3469
+ IR Inten    --     43.9288                20.3566                20.9791
+ Frequencies --   3125.1288              3152.8726              3159.6285
+ IR Inten    --     12.8124                 4.2941                11.2996
+ Frequencies --   3167.1537              3235.7481              3242.6478
+ IR Inten    --      9.3515                 2.6294                 5.5844
+ Frequencies --   3260.9398              3269.4788              3293.2520
+ IR Inten    --      1.7128                 1.5782                 0.5139
+gas/prod_gas.log
+ Frequencies --     36.8441                42.1361               118.8282
+ IR Inten    --      0.5751                 0.1394                 0.4767
+ Frequencies --    162.6042               199.0644               235.3507
+ IR Inten    --      2.3944                 1.5741                 0.2835
+ Frequencies --    243.7385               270.7141               319.6479
+ IR Inten    --      1.8298                 4.3914                 1.9446
+ Frequencies --    336.7486               395.8417               404.8966
+ IR Inten    --      0.6430                 3.2665                 1.1129
+ Frequencies --    466.6093               494.8444               536.0392
+ IR Inten    --      4.4510                 0.1987                 1.4631
+ Frequencies --    584.5197               665.4564               717.1983
+ IR Inten    --     18.0984                 2.3129                24.1812
+ Frequencies --    725.8577               746.3585               779.7833
+ IR Inten    --      9.3500                34.3795                 3.8676
+ Frequencies --    814.7255               842.8489               848.3206
+ IR Inten    --     30.4218                 9.8695                10.6075
+ Frequencies --    876.4990               908.1633               961.8286
+ IR Inten    --      0.9144                 2.6158                 8.6734
+ Frequencies --    975.2241              1003.8073              1033.5921
+ IR Inten    --      0.9685                 8.8521                 5.8982
+ Frequencies --   1043.5097              1075.8520              1086.2749
+ IR Inten    --     25.5334                16.2627                 6.6854
+ Frequencies --   1092.8641              1133.7992              1169.3761
+ IR Inten    --     21.5622                56.8134                55.0669
+ Frequencies --   1181.9639              1195.2843              1232.3115
+ IR Inten    --      7.7346                 3.3001                 1.6335
+ Frequencies --   1250.1770              1285.1009              1349.4375
+ IR Inten    --      3.9733                26.4101                 4.2233
+ Frequencies --   1358.1305              1370.0134              1378.0644
+ IR Inten    --      2.8740                 1.1098                24.6450
+ Frequencies --   1386.7997              1411.0795              1438.1845
+ IR Inten    --     15.2966                56.4415                 1.8781
+ Frequencies --   1500.0299              1503.5396              1509.7276
+ IR Inten    --      6.5467                 9.0366                 9.9376
+ Frequencies --   1511.7714              1641.9436              1678.9616
+ IR Inten    --      1.5705               286.8420                34.4785
+ Frequencies --   1737.1681              3019.9343              3024.1339
+ IR Inten    --      1.5801                16.2612                43.5454
+ Frequencies --   3042.9199              3066.1815              3073.8248
+ IR Inten    --     10.7027                19.9143                22.6292
+ Frequencies --   3099.7663              3105.9404              3116.5258
+ IR Inten    --      9.5221                 3.7344                24.3767
+ Frequencies --   3176.9577              3255.9825              3284.7811
+ IR Inten    --     20.4872                 0.0939                 3.5926
+methanol/nf_methanol.log
+ Frequencies --     97.6790               187.6665               240.2017
+ IR Inten    --      0.4430                 0.1353                 0.8314
+ Frequencies --    454.0433               542.1523               582.8122
+ IR Inten    --      1.0043                 0.3107                 8.5511
+ Frequencies --    606.1576               746.2548               786.7121
+ IR Inten    --     17.4887                13.3501               117.0508
+ Frequencies --    805.2842               882.8809               889.3460
+ IR Inten    --     64.9958                 1.0615                52.9642
+ Frequencies --    930.6331               953.8129              1045.0694
+ IR Inten    --      1.5817                51.9709               155.1929
+ Frequencies --   1096.7429              1155.8963              1245.2671
+ IR Inten    --    104.3820                95.3209               119.8668
+ Frequencies --   1271.9007              1369.9852              1430.7007
+ IR Inten    --     25.7820              1583.9974                 8.9634
+ Frequencies --   1466.6817              1505.2641              1595.5858
+ IR Inten    --    749.1445               184.5254               132.5054
+ Frequencies --   3283.2230              3301.1946              3311.0589
+ IR Inten    --      0.9747                14.7816                 5.7719
+methanol/ts1_methanol.log
+ Frequencies --   -402.9347                62.7296                76.2220
+ IR Inten    --    990.2995                 3.7094                 0.3202
+ Frequencies --     94.7976               105.2268               148.3779
+ IR Inten    --      7.9626                22.7279                 1.2561
+ Frequencies --    165.7982               191.2730               202.9735
+ IR Inten    --     11.3867                11.8164                 5.2969
+ Frequencies --    213.5800               264.8919               340.7496
+ IR Inten    --      1.4872                 1.9264                 1.7336
+ Frequencies --    416.5794               457.1261               470.8951
+ IR Inten    --      0.9120                24.4223                 9.5101
+ Frequencies --    526.4283               537.6406               568.7871
+ IR Inten    --     70.8767                10.8463                29.1731
+ Frequencies --    589.1728               687.4997               708.8596
+ IR Inten    --     96.4266                 3.6461                35.2220
+ Frequencies --    745.9515               774.8673               819.2939
+ IR Inten    --      4.7210               153.9960                 9.9016
+ Frequencies --    839.0620               869.2988               904.7377
+ IR Inten    --    331.6498                55.3005                 3.0317
+ Frequencies --    940.1049               979.9082               999.1806
+ IR Inten    --     35.7031                24.2029               161.0697
+ Frequencies --   1009.1215              1025.5000              1033.4115
+ IR Inten    --     19.2755                41.6094                39.7160
+ Frequencies --   1047.2568              1058.4468              1075.7186
+ IR Inten    --     45.7336                67.3774                70.9714
+ Frequencies --   1103.7709              1135.0210              1144.4680
+ IR Inten    --     39.5226               115.3375               216.3088
+ Frequencies --   1179.8455              1242.8276              1291.8308
+ IR Inten    --    332.6339               188.8481               107.1002
+ Frequencies --   1334.9413              1339.2159              1346.1262
+ IR Inten    --    441.2113                62.6676               745.3614
+ Frequencies --   1392.0382              1410.8580              1423.9007
+ IR Inten    --     40.6064                32.4525               113.6566
+ Frequencies --   1463.9858              1473.7454              1479.4101
+ IR Inten    --    100.4684               439.9496               743.9631
+ Frequencies --   1495.1720              1555.3231              1605.1793
+ IR Inten    --     42.0434               127.9484                74.9079
+ Frequencies --   1642.2324              3030.6073              3079.6821
+ IR Inten    --     25.9614                 7.4885                 7.3690
+ Frequencies --   3142.2969              3158.7690              3174.9214
+ IR Inten    --     29.4492                 6.1069                10.2739
+ Frequencies --   3183.6697              3207.5850              3244.1294
+ IR Inten    --     20.9761                 1.6238                 2.1376
+ Frequencies --   3261.3172              3272.5609              3298.8037
+ IR Inten    --      4.7361                 2.0873                 0.7121
+methanol/prod_methanol.log
+ Frequencies --     43.4001                58.9850               118.7000
+ IR Inten    --      1.1666                 0.4146                 1.0889
+ Frequencies --    166.1053               202.8121               239.0193
+ IR Inten    --      6.9558                 2.5406                 3.5798
+ Frequencies --    249.2403               269.5354               316.7596
+ IR Inten    --      0.1901                 7.8564                 3.2168
+ Frequencies --    343.5725               388.3066               403.4750
+ IR Inten    --      1.2517                 9.3073                 2.8554
+ Frequencies --    456.7715               497.9331               538.2734
+ IR Inten    --     10.7068                 0.2344                 4.2856
+ Frequencies --    581.3640               660.3196               712.4470
+ IR Inten    --     40.9917                 6.6723                63.1801
+ Frequencies --    729.5714               745.4051               775.1529
+ IR Inten    --     11.1349                68.8704                 8.8228
+ Frequencies --    810.7234               839.2520               844.9851
+ IR Inten    --     58.2699                11.8887                21.1667
+ Frequencies --    871.6157               904.3098               955.1396
+ IR Inten    --      3.5950                 4.2513                13.9695
+ Frequencies --    971.5730              1003.6431              1036.4327
+ IR Inten    --      9.1737                30.8437                49.8551
+ Frequencies --   1037.0980              1071.1319              1085.5255
+ IR Inten    --     11.2179                45.1439                52.7804
+ Frequencies --   1087.0096              1143.5871              1157.1690
+ IR Inten    --     10.7559                86.8043               119.8068
+ Frequencies --   1181.3349              1191.8078              1231.7351
+ IR Inten    --     35.7040                 8.8138                 4.3611
+ Frequencies --   1245.5053              1282.1654              1340.6964
+ IR Inten    --     11.0905                54.2629                 9.2806
+ Frequencies --   1349.2521              1359.0482              1371.7981
+ IR Inten    --      3.2267                 5.8837                54.5399
+ Frequencies --   1381.4913              1411.8570              1423.5283
+ IR Inten    --     11.9771               124.2784                 1.8728
+ Frequencies --   1481.1157              1482.8221              1486.1862
+ IR Inten    --      6.5290                15.5737                22.8332
+ Frequencies --   1489.7783              1563.9601              1683.1126
+ IR Inten    --      3.1882               836.3716                69.7031
+ Frequencies --   1723.9962              3023.9983              3030.6602
+ IR Inten    --     10.7667                46.8388                45.5459
+ Frequencies --   3045.0531              3068.2955              3093.2624
+ IR Inten    --     16.8733                32.6508                14.3893
+ Frequencies --   3104.0497              3111.3053              3111.7261
+ IR Inten    --     34.4771                26.7738                34.2675
+ Frequencies --   3180.5369              3257.6122              3287.0048
+ IR Inten    --     28.2566                 1.2386                 0.8940
+    Summary of reaction path following
+ --------------------------------------------------------------------------
+                        Energy    RxCoord
+   1                   -0.07378  -5.56706
+   2                   -0.07341  -5.42797
+   3                   -0.07301  -5.28890
+   4                   -0.07256  -5.14983
+   5                   -0.07204  -5.01076
+   6                   -0.07143  -4.87169
+   7                   -0.07071  -4.73261
+   8                   -0.06985  -4.59353
+   9                   -0.06882  -4.45444
+  10                   -0.06760  -4.31532
+  11                   -0.06616  -4.17617
+  12                   -0.06449  -4.03700
+  13                   -0.06258  -3.89781
+  14                   -0.06045  -3.75862
+  15                   -0.05809  -3.61941
+  16                   -0.05555  -3.48020
+  17                   -0.05283  -3.34099
+  18                   -0.04997  -3.20178
+  19                   -0.04699  -3.06257
+  20                   -0.04392  -2.92336
+  21                   -0.04078  -2.78415
+  22                   -0.03760  -2.64494
+  23                   -0.03441  -2.50572
+  24                   -0.03124  -2.36651
+  25                   -0.02810  -2.22730
+  26                   -0.02503  -2.08809
+  27                   -0.02205  -1.94887
+  28                   -0.01919  -1.80966
+  29                   -0.01646  -1.67045
+  30                   -0.01389  -1.53124
+  31                   -0.01150  -1.39203
+  32                   -0.00931  -1.25282
+  33                   -0.00733  -1.11361
+  34                   -0.00557  -0.97440
+  35                   -0.00405  -0.83519
+  36                   -0.00278  -0.69599
+  37                   -0.00174  -0.55678
+  38                   -0.00095  -0.41758
+  39                   -0.00039  -0.27840
+  40                   -0.00007  -0.13924
+  41                    0.00000   0.00000
+  42                   -0.00004   0.13924
+  43                   -0.00031   0.27838
+  44                   -0.00075   0.41756
+  45                   -0.00134   0.55676
+  46                   -0.00205   0.69596
+  47                   -0.00287   0.83517
+  48                   -0.00378   0.97438
