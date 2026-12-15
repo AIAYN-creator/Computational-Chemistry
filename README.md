@@ -67,7 +67,7 @@ Every pattern is shown on the real Gaussian output it reads, and ends with links
 | 05–06 | [**Excited states**](sessions/05-06-excited-states/) | CIS, ZINDO, TD-B3LYP · 3-21G → 6-311++G** · Gaussian 09 | Semiempirical and post-HF methods meet UV–Vis spectra. CIS converges with the basis set to bands 40 nm short of experiment, because what it lacks is correlation; TD-B3LYP cuts the error to 7–15 nm and ZINDO, fitted to spectra, does best on the two shorter molecules ([case study and report](sessions/05-06-excited-states/report/)) |
 | 07 | [**Solvent effects**](sessions/07-solvent-effects/) | HF · PCM, SMD · Gaussian 09 | The gas phase is left behind. In water, 1,2-dichloroethane turns from 8 % to 58 % gauche, and the SN2 barrier from the complex rises from 3 to 17 kcal/mol. The Menshutkin reaction in six media shows that solvent effects saturate against ε because the reaction field does, through the Onsager function f(ε): against f(ε) every quantity is a straight line ([case study and report](sessions/07-solvent-effects/report/)). Along the way, a symmetry number that Gaussian can miss and the 0.65 kcal/mol it costs *(in progress)* |
 | 08 | [**Molecular dynamics**](sessions/08-molecular-dynamics/) | Classical MD · AMBER, CHARMM · NAMD, VMD | From one structure to an ensemble: water, a sodium ion and the protein ubiquitin, 100 ps each. The temperature of water fluctuates exactly as the canonical ensemble predicts from its 9999 degrees of freedom, and its energy fluctuation gives a heat capacity 50 % too high, because a water meant to be rigid runs as three classical springs. TIP3P gets the hydrogen bond but not the tetrahedral second shell; Na⁺ holds 5.8 waters at 2.38 Å, as X-ray diffraction finds. Ubiquitin against its crystal: 100 ps find where the protein is flexible only in part, and a correlation of 0.82 over the chain is set by six residues ([case study and report](sessions/08-molecular-dynamics/report/)) |
-| 09 | **Final exercise: a Diels–Alder reaction** | To be added | The course closes with an exercise of its own: the Diels–Alder reaction between 2-nitrofuran and isoprene. Calculations, analysis and the presentation of its defence will be added when the course ends *(coming)* |
+| 09 | [**Final exercise: a slow Diels–Alder**](sessions/09-final-exercise/) | B3LYP/6-31+G(d) · SMD · TST · Gaussian 09 | 2-nitrofuran + isoprene, defended as a presentation. Four transition states and one step in the gas phase; in methanol, an asynchronous transition state that leads to a cyclic nitronate, and a barrier 30 kJ/mol lower. Against the experiment, B3LYP is 33 kJ/mol too slow, and dispersion is what it misses; its regioselectivity, 3.5 : 1 against 1 : 1, errs by only 4 kJ/mol ([presentation](sessions/09-final-exercise/presentation/presentation.pdf)) |
 
 The final exercise closes the course and this repository.
 
@@ -115,7 +115,8 @@ The final exercise closes the course and this repository.
     ├── 04-sn2-reaction/           # Same layout (in progress)
     ├── 05-06-excited-states/      # Sessions 05 and 06, taught together
     ├── 07-solvent-effects/        # Same layout (in progress)
-    └── 08-molecular-dynamics/     # NAMD and VMD; analysis scripts in Python
+    ├── 08-molecular-dynamics/     # NAMD and VMD; analysis scripts in Python
+    └── 09-final-exercise/         # Diels–Alder of 2-nitrofuran and isoprene, and the presentation
 ```
 
 Every session follows the same layout. A `report/` folder appears only when the session has a written report.
