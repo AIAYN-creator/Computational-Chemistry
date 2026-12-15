@@ -1,0 +1,5 @@
+# rows: gas benzene ethanol methanol | dG_ts1 dG_ts2 dG_ts3 dG_ts4 (kJ/mol, 423 K, 1 mol m-3) k_regioI (m3/mol/s) t_half (days) endo_NO2_fraction regio_I_over_II
+216 215.9 218.4 221 7.814e-14 1.532e+04 0.4965 2.704
+219 219.6 222.4 225.7 2.989e-14 4.006e+04 0.5397 3.498
+190.1 193.2 nan nan 8.581e-11 13.95 0.7121 nan
+186.5 191.8 199.5 208.5 2.049e-10 5.843 0.8195 46.18
