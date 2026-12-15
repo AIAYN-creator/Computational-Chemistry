@@ -42,6 +42,12 @@ The aim is to show the whole workflow, not only the final numbers: how each calc
 <td width="50%"><a href="sessions/08-molecular-dynamics/report/"><img src="docs/cards/card_bfactors.png" alt="r 0.82: one correlation, set by six residues"></a></td>
 </tr>
 </table>
+<table>
+<tr>
+<td width="50%"><a href="sessions/09-final-exercise/"><img src="docs/cards/card_halflife.png" alt="110 years: B3LYP's half-life; the flask needs 3 days"></a></td>
+<td width="50%"><a href="sessions/09-final-exercise/#beyond-the-presentation-the-regioselectivity"><img src="docs/cards/card_regio.png" alt="4.4 kJ/mol: wrong by 33 in the barrier, by 4 in the selectivity"></a></td>
+</tr>
+</table>
 
 Each card links to the full story. They are drawn from the session data by [`docs/make_cards.py`](docs/make_cards.py).
 

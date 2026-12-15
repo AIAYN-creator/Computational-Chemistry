@@ -19,6 +19,7 @@ OUT.mkdir(exist_ok=True)
 BLUE, ORANGE, AQUA = "#2a78d6", "#eb6834", "#1baf7a"
 INK, INK_2, GRID = "#0b0b0b", "#52514e", "#e4e3df"
 SURFACE, CARD = "#fafaf8", "#ffffff"
+R_KJ = 8.314462618e-3  # kJ mol-1 K-1
 HARTREE_TO_EV, HARTREE_TO_KCAL = 27.211386, 627.5095
 
 plt.rcParams.update({
@@ -403,6 +404,69 @@ def card_bfactors():
          "SESSION 08 · REPORT", draw, "card_bfactors.png")
 
 
+# --- 14 and 15. The final exercise: half-life and regioselectivity ----------
+S09 = ROOT / "sessions/09-final-exercise"
+
+
+def final_results():
+    """Rows gas, benzene, ethanol, methanol of results.dat."""
+    r = np.loadtxt(S09 / "results.dat")
+    return dict(zip(["gas", "benzene", "ethanol", "methanol"], r))
+
+
+def card_halflife():
+    r = final_results()
+    days = {"gas": r["gas"][5], "benzene": r["benzene"][5], "EtOH": r["ethanol"][5], "MeOH": r["methanol"][5]}
+    exp_days = 3.0                                    # 53 % after 72 h, about one half-life
+    years_bz = days["benzene"] / 365.25
+    ratio = days["benzene"] / exp_days
+
+    def draw(ax):
+        labels = list(days) + ["flask"]
+        values = list(days.values()) + [exp_days]
+        colours = [INK_2, BLUE, AQUA, AQUA, ORANGE]
+        ax.barh(range(5), values, color=colours, height=0.6)
+        ax.set_xscale("log")
+        ax.set_yticks(range(5), labels, fontsize=8)
+        ax.invert_yaxis()
+        ticks = [1, 7, 30, 365.25, 3652.5, 36525]
+        ax.xaxis.set_major_locator(plt.FixedLocator(ticks))
+        ax.xaxis.set_minor_locator(plt.NullLocator())
+        ax.set_xticks(ticks, ["1 d", "1 wk", "1 mo", "1 yr", "10 yr", "100 yr"], fontsize=7)
+        ax.set_xlim(0.5, 1e5)
+        ax.set_xlabel("half-life of 2-nitrofuran, 423 K", fontsize=8)
+        ax.grid(axis="y", visible=False)
+
+    card(f"{years_bz:.0f}", "years", "B3LYP's half-life;\nthe flask needs 3 days",
+         f"2-nitrofuran + isoprene in benzene, 150 °C.\nAbout {round(ratio, -3):,.0f} times too slow: the barrier is about\n33 kJ/mol too high, and dispersion is missing.",
+         "FINAL EXERCISE", draw, "card_halflife.png")
+
+
+def card_regio():
+    r = final_results()
+    ratio = {"gas": r["gas"][7], "benzene": r["benzene"][7], "MeOH": r["methanol"][7]}
+    err = R_KJ * 423.15 * np.log(ratio["benzene"])
+
+    def draw(ax):
+        labels = list(ratio) + ["experiment"]
+        values = list(ratio.values()) + [1.0]
+        ax.bar(range(4), values, color=[INK_2, BLUE, AQUA, ORANGE], width=0.6)
+        ax.set_yscale("log")
+        ax.set_xticks(range(4), labels, fontsize=8)
+        for x, v in enumerate(values):
+            ax.text(x, v * 1.25, f"{v:.1f}" if v < 10 else f"{v:.0f}", ha="center", fontsize=8, color=INK)
+        ax.set_ylim(0.5, 150)
+        ax.yaxis.set_major_locator(plt.FixedLocator([1, 3, 10, 30, 100]))
+        ax.yaxis.set_major_formatter(plt.ScalarFormatter())
+        ax.yaxis.set_minor_formatter(plt.NullFormatter())
+        ax.set_ylabel("regioisomer I : II", fontsize=8)
+        ax.grid(axis="x", visible=False)
+
+    card(f"{err:.1f}", "kJ/mol", "Wrong by 33 in the barrier,\nby 4 in the selectivity",
+         f"B3LYP predicts I : II = {ratio['benzene']:.1f} in benzene; the flask\ngives 1 : 1. Differences hold up far better\nthan absolute values. Methanol: {ratio['MeOH']:.0f} : 1.",
+         "FINAL EXERCISE", draw, "card_regio.png")
+
+
 if __name__ == "__main__":
     card_rhf()
     card_gauche()
@@ -416,3 +480,5 @@ if __name__ == "__main__":
     card_canonical()
     card_gauche_water()
     card_bfactors()
+    card_halflife()
+    card_regio()
